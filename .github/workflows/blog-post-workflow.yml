@@ -14,14 +14,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
+        env:
+          TZ: Asia/Tokyo
         with:
           feed_list: "https://zenn.dev/tesseract/feed"
           max_post_count: "5"
-          date_format: 'UTC:yyyy/mm/dd HH:MM "UTC"'
-          item_exec: |
-            post.description = post.date.toLocaleString('ja-JP', {
-              timeZone: 'Asia/Tokyo',
-              year: 'numeric', month: '2-digit', day: '2-digit',
-              hour: '2-digit', minute: '2-digit'
-            }) + ' JST'
-          template: "$newline $emojiKey(0️⃣,1️⃣,2️⃣,3️⃣,4️⃣) [$title]($url) ($description / $date)$newline"
+          date_format: 'yyyy/mm/dd HH:MM "JST"'
+          template: "$newline $emojiKey(0️⃣,1️⃣,2️⃣,3️⃣,4️⃣) [$title]($url) ($date)$newline"
