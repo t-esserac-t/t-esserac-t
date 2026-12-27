@@ -6,7 +6,7 @@ Software Engineer & Technical Lead | IP Broadcast, Network Monitoring and Media 
 
 - 🌱 I’m currently learning **Software architecture, distributed systems and product management**
 
-- 📝 I regularly write articles on [https://zenn.dev/tesseract](https://zenn.dev/tesseract) [![Likes](https://badgen.org/img/zenn/tesseract/likes?style=flat-square)](https://zenn.dev/tesseract)
+- 📝 I regularly write articles on [https://zenn.dev/tesseract](https://zenn.dev/tesseract) [![Likes](https://badgen.org/img/zenn/tesseract/likes?style=for-the-badge)](https://zenn.dev/tesseract)
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/hanae-mokuho-81bab8273/](https://www.linkedin.com/in/hanae-mokuho-81bab8273/)
 
