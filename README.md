@@ -14,15 +14,15 @@ Software Engineer & Technical Lead | IP Broadcast, Network Monitoring and Media 
 
 ### Blog posts
 <!-- BLOG-POST-LIST:START -->
- 0️⃣ [Windows標準機能だけでWin+Shift+Sのスクショを自動リネームする](https://zenn.dev/tesseract/articles/c4502abbbc7b00) (2026/08/11 04:14 JST)
+ 0️⃣ [blog-post-workflowでREADMEに載せるブログ記事の日付をJST表記にする](https://zenn.dev/tesseract/articles/1150d1870ac008) (2026/12/28 01:10 JST)
 
- 1️⃣ [CI環境はまだないが、それでもデグレは止めたい: 強権的pom.xmlで水際対策](https://zenn.dev/tesseract/articles/599891896127b5) (2026/04/18 18:17 JST)
+ 1️⃣ [Windows標準機能だけでWin+Shift+Sのスクショを自動リネームする](https://zenn.dev/tesseract/articles/c4502abbbc7b00) (2026/08/11 04:14 JST)
 
- 2️⃣ [設計と実態の乖離を防ぐ、開発現場での作図ツール オススメ2選](https://zenn.dev/tesseract/articles/6c2c9f91986b2c) (2025/12/20 20:21 JST)
+ 2️⃣ [CI環境はまだないが、それでもデグレは止めたい: 強権的pom.xmlで水際対策](https://zenn.dev/tesseract/articles/599891896127b5) (2026/04/18 18:17 JST)
 
- 3️⃣ [nmos-cppによるダミーNMOS環境の構築【Windows】](https://zenn.dev/tesseract/articles/0b7400834e9d50) (2025/12/04 01:33 JST)
+ 3️⃣ [設計と実態の乖離を防ぐ、開発現場での作図ツール オススメ2選](https://zenn.dev/tesseract/articles/6c2c9f91986b2c) (2025/12/20 20:21 JST)
 
- 4️⃣ [nats server runのデフォルトポートって4222じゃないの？](https://zenn.dev/tesseract/articles/dbde1b639124c6) (2025/10/23 03:03 JST)
+ 4️⃣ [nmos-cppによるダミーNMOS環境の構築【Windows】](https://zenn.dev/tesseract/articles/0b7400834e9d50) (2025/12/04 01:33 JST)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
